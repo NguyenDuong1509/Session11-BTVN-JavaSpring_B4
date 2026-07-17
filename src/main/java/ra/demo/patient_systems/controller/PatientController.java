@@ -24,4 +24,9 @@ public class PatientController {
 
         return patientService.getAllPatients();
     }
+    @GetMapping("/error")
+    public String testError(){
+        int a = 10 / 0;
+        return "OK";
+    }
 }
